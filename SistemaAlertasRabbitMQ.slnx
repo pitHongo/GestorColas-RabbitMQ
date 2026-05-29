@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ConsumidorAuditoria/ConsumidorAuditoria.csproj" />
+  <Project Path="ConsumidorCritico/ConsumidorCritico.csproj" />
+  <Project Path="ProductorAlertas/ProductorAlertas.csproj" />
+</Solution>
